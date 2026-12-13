@@ -1,21 +1,23 @@
-# Spot on Door: UI screens
+<div align="center">
+  
+  # 📱 Spot on Door (SOD) - UI Screens
+  
+  **A high-fidelity, static UI preview for the Spot on Door customer and partner mobile applications.**
+  
+  [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)]()
+  [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)]()
+  [![UI/UX](https://img.shields.io/badge/UI%2FUX-Design-FF6B00?style=for-the-badge)]()
+  [![Status](https://img.shields.io/badge/Status-Mockups-blue?style=for-the-badge)]()
 
-Static design previews for the SOD customer and partner apps. These are mockups, not the working app.
+  <p align="center">
+    Static design previews for the SOD customer and partner apps. <br />
+    <i>These are mockups, not the working app.</i>
+  </p>
+</div>
 
-## View
-Download or clone the repository and open `index.html` in a browser.
+---
 
-## Structure
-- `index.html`: all screens on one page
-- `screens/customer/`: 18 screens
-- `screens/partner/`: 6 screens
-
-## Design basics
-- Frame: 390 x 844
-- Fonts: Plus Jakarta Sans (headings), Inter (body), loaded from Google Fonts
-- Text: #141414, brand orange: #FF6B00, orange text: #A84300, partner action blue: #0057DB
-
-## 📱 Screenshots
+## 📸 Screenshots
 
 <div align="center">
   <table>
@@ -70,15 +72,24 @@ Download or clone the repository and open `index.html` in a browser.
   </table>
 </div>
 
+---
 
+## 🚀 How to View
 
+To view the interactive preview, you don't need to install anything. 
+1. **Download** or **Clone** this repository.
+2. Navigate to the project folder.
+3. Double-click **`index.html`** to open it in any web browser.
 
+---
 
+## 📂 Project Structure
 
-
-
-
-## Note
-Names, prices, ratings and booking details are sample data. Grey boxes are image placeholders.
-
-All rights reserved.
+```text
+Spot-on-Door-UI/
+│
+├── index.html              # All screens displayed on one page
+├── screens/
+│   ├── customer/           # 18 screens (Onboarding, Home, Cart, Tracking, etc.)
+│   └── partner/            # 6 screens (Dashboard, KYC, Order Alerts, etc.)
+└── README.md
