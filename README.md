@@ -16,7 +16,7 @@ Download or clone the repository and open `index.html` in a browser.
 - Text: #141414, brand orange: #FF6B00, orange text: #A84300, partner action blue: #0057DB
 
 ## Screenshorts
-<h1><img width="276" height="606" alt="image" src="https://github.com/user-attachments/assets/0857842b-2586-4b6a-9d3a-b4f678db7471" /></h1>
+<h2>HOME PAGE </h2><img width="276" height="606" alt="image" src="https://github.com/user-attachments/assets/0857842b-2586-4b6a-9d3a-b4f678db7471" />
 <img width="272" height="602" alt="image" src="https://github.com/user-attachments/assets/6eaed6f0-9e2e-443a-a096-05e4fbd83d1c" />
 <img width="272" height="602" alt="image" src="https://github.com/user-attachments/assets/d44cdbf4-160f-48cd-9b31-cbe7b6ee183f" />
 <img width="277" height="606" alt="image" src="https://github.com/user-attachments/assets/8d64101a-85e6-4262-8a19-a91f0c2658df" />
